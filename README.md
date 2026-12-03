@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://velrix.us.ci/">
-    <img src="https://velrix.us.ci/assets/velrix-share-card.png?v=2" alt="Velrix Studio - Websites &amp; AI Receptionists" width="100%" />
+    <img src="https://velrix.us.ci/assets/velrix-share-card.jpg?v=3" alt="Velrix Studio - Websites &amp; AI Receptionists" width="100%" />
   </a>
 </p>
 
